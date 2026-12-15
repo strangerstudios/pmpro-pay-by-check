@@ -11,6 +11,38 @@ function pmpropbc_pmpro_valid_gateways($gateways)
 }
 add_filter("pmpro_valid_gateways", "pmpropbc_pmpro_valid_gateways");
 
+/**
+ * Don't allow checkouts to use the check gateway for levels that do not offer paying by check.
+ *
+ * @since TBD
+ *
+ * @param bool $continue Whether the checkout should continue.
+ * @return bool
+ */
+function pmpropbc_registration_checks( $continue ) {
+	global $gateway, $pmpro_level;
+
+	// Bail if the checkout is already stopped, isn't using the check gateway, or check is the site's main gateway.
+	if ( ! $continue || 'check' !== $gateway || 'check' === get_option( 'pmpro_gateway' ) || empty( $pmpro_level->id ) ) {
+		return $continue;
+	}
+
+	// Free levels don't use a gateway.
+	if ( pmpro_isLevelFree( $pmpro_level ) ) {
+		return $continue;
+	}
+
+	// Stop the checkout if paying by check is turned off for this level.
+	$options = pmpropbc_getOptions( $pmpro_level->id );
+	if ( empty( $options['setting'] ) ) {
+		pmpro_setMessage( __( 'This payment method is not available for this membership level.', 'pmpro-pay-by-check' ), 'pmpro_error' );
+		return false;
+	}
+
+	return $continue;
+}
+add_filter( 'pmpro_registration_checks', 'pmpropbc_registration_checks' );
+
 /*
 	Add pay by check as an option
 */
