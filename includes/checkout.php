@@ -14,7 +14,7 @@ add_filter("pmpro_valid_gateways", "pmpropbc_pmpro_valid_gateways");
 /**
  * Don't allow checkouts to use the check gateway for levels that do not offer paying by check.
  *
- * @since TBD
+ * @since 1.1.12
  *
  * @param bool $continue Whether the checkout should continue.
  * @return bool
