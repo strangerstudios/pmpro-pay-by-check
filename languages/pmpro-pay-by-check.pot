@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Pay by Check Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Pay by Check Add On 1.1.11\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-16T17:34:29+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-16T14:54:39+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Pay by Check Add On 1.1.12\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-pay-by-check\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-pay-by-check.php
+#: pmpro-pay-by-check.php:3
 msgid "Paid Memberships Pro - Pay by Check Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-pay-by-check.php
+#: pmpro-pay-by-check.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-pay-by-check-add-on/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-pay-by-check.php
+#: pmpro-pay-by-check.php:5
 msgid "A collection of customizations useful when allowing users to pay by check for Paid Memberships Pro levels."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-pay-by-check.php
+#: pmpro-pay-by-check.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-pay-by-check.php
+#: pmpro-pay-by-check.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -89,7 +89,7 @@ msgid "New Order for {{ display_name }} at {{ sitename }}"
 msgstr ""
 
 #: includes/admin.php:14
-#: includes/checkout.php:27
+#: includes/checkout.php:59
 msgid "Check"
 msgstr ""
 
@@ -152,33 +152,37 @@ msgstr ""
 msgid "Cancel Membership"
 msgstr ""
 
-#: includes/checkout.php:36
+#: includes/checkout.php:38
+msgid "This payment method is not available for this membership level."
+msgstr ""
+
+#: includes/checkout.php:68
 msgid "Choose Your Payment Method"
 msgstr ""
 
-#: includes/checkout.php:46
+#: includes/checkout.php:78
 msgid "Pay with PayPal"
 msgstr ""
 
-#: includes/checkout.php:48
+#: includes/checkout.php:80
 msgid "Pay with 2Checkout"
 msgstr ""
 
-#: includes/checkout.php:50
+#: includes/checkout.php:82
 msgid "Pay with PayFast"
 msgstr ""
 
-#: includes/checkout.php:52
+#: includes/checkout.php:84
 msgid "Pay by Credit Card"
 msgstr ""
 
-#: includes/checkout.php:59
-#: includes/checkout.php:272
+#: includes/checkout.php:91
+#: includes/checkout.php:304
 #, php-format
 msgid "Pay by %s"
 msgstr ""
 
-#: includes/checkout.php:68
+#: includes/checkout.php:100
 msgid "Check Out with PayPal"
 msgstr ""
 
